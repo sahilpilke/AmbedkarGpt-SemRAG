@@ -1,0 +1,23 @@
+# config.yaml
+
+data:
+  pdf_path: "data/Ambedkar_book.pdf"
+  processed_dir: "data/processed"
+  chunks_path: "data/processed/chunks.json"
+  kg_path: "data/processed/knowledge_graph.pkl"
+
+chunking:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  similarity_threshold: 0.25     # θ — lowered for better chunk merging & recall
+  min_chunk_size: 200
+  max_chunk_size: 800
+  buffer_size: 2                 # neighbouring chunk context
+
+retrieval:
+  tau_entity: 0.15               # τ_e — easier to select relevant entities
+  tau_chunk: 0.15               # τ_d — easier to accept relevant chunks
+  top_k_local: 8                 # number of top chunks for local search
+  top_k_global: 4                # number of communities for global traversal
+
+llm:
+  model_name: "mistral"          # local model served via Ollama

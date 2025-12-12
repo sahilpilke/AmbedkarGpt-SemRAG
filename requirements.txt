@@ -1,0 +1,18 @@
+# Core RAG + SemRAG stack
+sentence-transformers>=2.2.2
+scikit-learn>=1.3.0
+spacy>=3.7.0
+networkx>=3.2.0
+python-louvain>=0.16
+chromadb>=0.4.0
+pypdf>=4.0.0
+nltk>=3.8.1
+
+# LLM + orchestration (local)
+ollama>=0.1.0
+langchain>=0.1.0
+langchain-community>=0.1.0
+
+# Utils
+pyyaml>=6.0.0
+tqdm>=4.66.0
